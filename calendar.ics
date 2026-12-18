@@ -7,7 +7,7 @@ X-WR-CALNAME:Gestor Expedientes
 X-WR-CALDESC:Plazos y tareas del despacho
 BEGIN:VEVENT
 UID:0878b12f307c10ba@gestor
-DTSTAMP:20261218T100446Z
+DTSTAMP:20261218T100448Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🔴 S/N — Subsanar alta EJCAT | Éric Expósito | 609/2026 -40J | TI. Sección Contencioso-Administrativo. Plaza 10.
